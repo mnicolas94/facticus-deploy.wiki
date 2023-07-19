@@ -8,4 +8,7 @@
   - Build platforms
     - Android
   - Deploy platforms
+    - Telegram
+    - Itch.io
+    - Play Store
 - Override variables feature
