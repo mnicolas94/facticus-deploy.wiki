@@ -1,3 +1,11 @@
-* How to install
-* How to setup
-* Creating your first deploy configuration
+- How to install
+- How to setup
+- Creating your first deploy configuration
+- UI reference
+  - Package settings
+  - Build-Deploy Set
+  - Build-Deploy Element
+  - Build platforms
+    - Android
+  - Deploy platforms
+- Override variables feature
