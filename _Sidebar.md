@@ -11,4 +11,4 @@
     - Telegram
     - Itch.io
     - Play Store
-- Override variables feature
+- [Override variables feature](https://github.com/mnicolas94/facticus-deploy/wiki/Override-variables-feature)
