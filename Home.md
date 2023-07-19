@@ -1,4 +1,3 @@
-Welcome to the facticus-deploy wiki!
+Welcome to the Deploy wiki!
 
 TODO: Create a more detailed documentation here
-[asdqwd](https://github.com/mnicolas94/facticus-deploy/wiki/Child-test)
