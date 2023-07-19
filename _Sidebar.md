@@ -2,7 +2,7 @@
 - How to setup
 - Creating your first deploy configuration
 - UI reference
-  - Package settings
+  - [Package settings](https://github.com/mnicolas94/facticus-deploy/wiki/Package-settings)
   - Build-Deploy Set
   - Build-Deploy Element
   - Build platforms
