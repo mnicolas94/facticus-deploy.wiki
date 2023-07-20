@@ -6,5 +6,5 @@ A Build-Deploy Set is a scriptable object that, basically, has a list of (build 
 
 * **Repository Branch Or Tag**: The repository's branch or tag you want to build.
 * **Override Variables**: A list of overrides you can apply to your proyect's scriptable objects. More info [here](https://github.com/mnicolas94/facticus-deploy/wiki/Override-variables-feature).
-* **Platforms**: A list of Build-Deploy elements. More info here.
+* **Platforms**: A list of Build-Deploy elements. More info [here](https://github.com/mnicolas94/facticus-deploy/wiki/Build%E2%80%90Deploy-Element).
 * **Build and Deploy button**: The button to execute the build and deploy process in CI backend selected in the settings.
