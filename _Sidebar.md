@@ -3,8 +3,8 @@
 - Creating your first deploy configuration
 - UI reference
   - [Package settings](https://github.com/mnicolas94/facticus-deploy/wiki/Package-settings)
-  - Build-Deploy Set
-  - Build-Deploy Element
+  - [Build-Deploy Set](https://github.com/mnicolas94/facticus-deploy/wiki/Build%E2%80%90Deploy-Set)
+  - [Build-Deploy Element](https://github.com/mnicolas94/facticus-deploy/wiki/Build%E2%80%90Deploy-Element)
   - Build platforms
     - Android
   - Deploy platforms
