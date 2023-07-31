@@ -4,6 +4,7 @@ The package settings window can be accessed by opening the Deploy editor window 
 </p>
 
 - **Workflow Id**: The file's name (without extension) of the workflow used to build and deploy your project with Github Actions. This file should be in the `<Git Directory>/.github/workflows/` directory. You don't have worry about setting this field's value or creating the file if you generate it with the `Generate workflow` button.
+- **Update Workflow Automatically**: Recommended value: true. Whether to update the GitHub Actions workflow with the last version. If true, it will modify the file `<Git Directory>/.github/workflows/<Workflow Id>.yml` every time you update Deploy through package manager. Remember to commit and push this change before clicking 'Build and Deploy', otherwise it will not take effect.
 - **Git Directory**: It should point to your git repository's root directory relative to your Unity project's root. Commonly, both directories match, in which case you should leave the field empty. ⚠️ This feature is not fully supported yet, if you find yourself in a case where both directories (unity project root and git root) don't match, please create an issue giving details.
 - **Default Asset Directory**: The directory (within the Assets folder) where Deploy assets, such as the settings and deploy sets, will be created.
 - **Backend**: The backend tool/platform/service used to run the builds. Options are:
