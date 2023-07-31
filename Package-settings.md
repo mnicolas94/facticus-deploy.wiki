@@ -1,10 +1,7 @@
 The package settings window can be accessed by opening the Deploy editor window `Tools -> Facticus -> Deploy -> Edit sets` and then clicking on the `Package settings` tab.
 <p align="center">
-    <img src="https://github.com/mnicolas94/facticus-deploy/assets/35781652/2142ad88-2576-4359-b58a-bdba7acd1985" alt>
+    <img src="https://github.com/mnicolas94/facticus-deploy/assets/35781652/0f71172a-e2b2-461c-8851-481927cd2ba1" alt>
 </p>
-<p align="center">
-    <em>Package settings from version 0.1.90. Your current version may differ.</em>
-</p>  
 
 - **Workflow Id**: The file's name (without extension) of the workflow used to build and deploy your project with Github Actions. This file should be in the `<Git Directory>/.github/workflows/` directory. You don't have worry about setting this field's value or creating the file if you generate it with the `Generate workflow` button.
 - **Git Directory**: It should point to your git repository's root directory relative to your Unity project's root. Commonly, both directories match, in which case you should leave the field empty. ⚠️ This feature is not fully supported yet, if you find yourself in a case where both directories (unity project root and git root) don't match, please create an issue giving details.
