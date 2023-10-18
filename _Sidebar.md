@@ -3,6 +3,6 @@
 - Creating your first deploy configuration
 - UI reference
   - [Package settings](https://github.com/mnicolas94/facticus-deploy/wiki/Package-settings)
-  - [Deploy Context](https://github.com/mnicolas94/facticus-deploy/wiki/Build%E2%80%90Deploy-Set)
+  - [Deploy Context](https://github.com/mnicolas94/facticus-deploy/wiki/Deploy-Context)
   - [Build-Deploy Element](https://github.com/mnicolas94/facticus-deploy/wiki/Build%E2%80%90Deploy-Element)
 - [Override variables feature](https://github.com/mnicolas94/facticus-deploy/wiki/Override-variables-feature)
