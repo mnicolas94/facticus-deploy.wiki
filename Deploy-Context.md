@@ -1,4 +1,4 @@
-A Build-Deploy Set is a scriptable object that, basically, has a list of (build platform, deploy platform) pairs. This list, among other configurations, are sent to Github Actions (or the backend selected in the [settings](https://github.com/mnicolas94/facticus-deploy/wiki/Package-settings)) to be built and deployed on those platforms.
+A Deploy Context is a scriptable object that, basically, has a list of (build platform, deploy platform) pairs. This list, among other configurations, are sent to Github Actions (or the backend selected in the [settings](https://github.com/mnicolas94/facticus-deploy/wiki/Package-settings)) to be built and deployed on those platforms.
 
 <p align="center">
     <img src="https://github.com/mnicolas94/facticus-deploy/assets/35781652/69538a90-c49b-46fb-b8a2-fbe18cae25dd" alt>
