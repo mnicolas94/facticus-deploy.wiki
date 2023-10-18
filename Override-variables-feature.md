@@ -1,4 +1,4 @@
-Every Build-Deploy set has a list called `Override Variables`. You can add scriptable objects to this list and specify new values for their fields. It's important to note that the actual scriptable object in your project will never change; these new values will only be overridden during the build process.
+Every Deploy context has a list called `Override Variables`. You can add scriptable objects to this list and specify new values for their fields. It's important to note that the actual scriptable object in your project will never change; these new values will only be overridden during the build process.
 
 https://github.com/mnicolas94/facticus-deploy/assets/35781652/d75303d7-c841-4987-b783-9986caa1373c
 
